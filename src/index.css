@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Daybreaker';
+  src: url('/0226-LNTH-Daybreaker.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  font-family: 'Daybreaker', sans-serif !important;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.ticket-shape {
+  mask-image: radial-gradient(circle at 0 0, transparent 8px, black 9px),
+    radial-gradient(circle at 100% 0, transparent 8px, black 9px),
+    radial-gradient(circle at 0 100%, transparent 8px, black 9px),
+    radial-gradient(circle at 100% 100%, transparent 8px, black 9px);
+  mask-composite: intersect;
+  /* Safari support */
+  -webkit-mask-image: radial-gradient(circle at 0 0, transparent 8px, black 9px),
+    radial-gradient(circle at 100% 0, transparent 8px, black 9px),
+    radial-gradient(circle at 0 100%, transparent 8px, black 9px),
+    radial-gradient(circle at 100% 100%, transparent 8px, black 9px);
+  -webkit-mask-composite: source-in;
+}
